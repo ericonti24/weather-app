@@ -1,0 +1,7 @@
+#lists the Python packages
+
+fastapi
+uvicorn
+psycopg[binary]
+httpx
+
